@@ -1,0 +1,183 @@
+{
+ "night": {
+  "label": "Highway at night",
+  "clip": "scene-41640f6466f34238b0c03f673abe9417-13_0102",
+  "captions": {
+   "real": "A driving scene filmed from a truck on a highway, in clear weather, at night, twilight.",
+   "clearmid": "A driving scene filmed from a truck on a highway, in clear weather, at midday.",
+   "overmorn": "A driving scene filmed from a truck on a highway, under an overcast sky, in the morning.",
+   "rainmid": "A driving scene filmed from a truck on a highway, in the rain, at midday.",
+   "rainnight": "A driving scene filmed from a truck on a highway, in the rain, at night, dark.",
+   "fognight": "A driving scene filmed from a truck on a highway, in fog, at night.",
+   "rainfog": "A driving scene filmed from a truck on a highway, in the rain, in fog.",
+   "snowmid": "A driving scene filmed from a truck on a highway, in snow, at midday."
+  },
+  "edits": {
+   "orig": "Recorded boxes",
+   "addcar": "Add a car",
+   "remove": "Remove a vehicle"
+  },
+  "samples": {
+   "orig": [
+    "real",
+    "clearmid",
+    "overmorn",
+    "rainmid",
+    "rainnight",
+    "fognight",
+    "rainfog",
+    "snowmid"
+   ],
+   "addcar": [
+    "real",
+    "clearmid",
+    "overmorn",
+    "rainmid",
+    "rainnight",
+    "fognight",
+    "rainfog",
+    "snowmid"
+   ],
+   "remove": [
+    "real",
+    "clearmid",
+    "overmorn",
+    "rainmid",
+    "rainnight",
+    "fognight",
+    "rainfog",
+    "snowmid"
+   ]
+  },
+  "frame": [
+   756,
+   712
+  ]
+ },
+ "rain": {
+  "label": "Highway in the rain",
+  "clip": "scene-b201f6e737e34c2d87830fc1e2911516-8_0170",
+  "captions": {
+   "real": "A driving scene filmed from a truck on a highway, in the rain, at midday.",
+   "clearmid": "A driving scene filmed from a truck on a highway, in clear weather, at midday.",
+   "overmorn": "A driving scene filmed from a truck on a highway, under an overcast sky, in the morning.",
+   "rainnight": "A driving scene filmed from a truck on a highway, in the rain, at night, dark.",
+   "fognight": "A driving scene filmed from a truck on a highway, in fog, at night.",
+   "rainfog": "A driving scene filmed from a truck on a highway, in the rain, in fog.",
+   "snowmid": "A driving scene filmed from a truck on a highway, in snow, at midday."
+  },
+  "edits": {
+   "orig": "Recorded boxes",
+   "addcar": "Add a car"
+  },
+  "samples": {
+   "orig": [
+    "real",
+    "clearmid",
+    "overmorn",
+    "rainnight",
+    "fognight",
+    "rainfog",
+    "snowmid"
+   ],
+   "addcar": [
+    "real",
+    "clearmid",
+    "overmorn",
+    "rainnight",
+    "fognight",
+    "rainfog",
+    "snowmid"
+   ]
+  },
+  "frame": [
+   756,
+   712
+  ]
+ },
+ "city": {
+  "label": "City",
+  "clip": "scene-2a8ba56871df4cbd9ae75f13c3171af2-6_0085",
+  "captions": {
+   "real": "A driving scene filmed from a truck in a city, under an overcast sky, at midday.",
+   "clearmid": "A driving scene filmed from a truck in a city, in clear weather, at midday.",
+   "overmorn": "A driving scene filmed from a truck in a city, under an overcast sky, in the morning.",
+   "rainmid": "A driving scene filmed from a truck in a city, in the rain, at midday.",
+   "rainnight": "A driving scene filmed from a truck in a city, in the rain, at night, dark.",
+   "fognight": "A driving scene filmed from a truck in a city, in fog, at night.",
+   "rainfog": "A driving scene filmed from a truck in a city, in the rain, in fog.",
+   "snowmid": "A driving scene filmed from a truck in a city, in snow, at midday."
+  },
+  "edits": {
+   "orig": "Recorded boxes",
+   "addcar": "Add a car"
+  },
+  "samples": {
+   "orig": [
+    "real",
+    "clearmid",
+    "overmorn",
+    "rainmid",
+    "rainnight",
+    "fognight",
+    "rainfog",
+    "snowmid"
+   ],
+   "addcar": [
+    "real",
+    "clearmid",
+    "overmorn",
+    "rainmid",
+    "rainnight",
+    "fognight",
+    "rainfog",
+    "snowmid"
+   ]
+  },
+  "frame": [
+   756,
+   712
+  ]
+ },
+ "terminal": {
+  "label": "Logistics terminal",
+  "clip": "scene-c1b21af2e68e4ab28d8afd75d8b8f34c-13_0170",
+  "captions": {
+   "real": "A driving scene filmed from a truck at a logistics terminal, in clear weather, at midday.",
+   "overmorn": "A driving scene filmed from a truck at a logistics terminal, under an overcast sky, in the morning.",
+   "rainmid": "A driving scene filmed from a truck at a logistics terminal, in the rain, at midday.",
+   "rainnight": "A driving scene filmed from a truck at a logistics terminal, in the rain, at night, dark.",
+   "fognight": "A driving scene filmed from a truck at a logistics terminal, in fog, at night.",
+   "rainfog": "A driving scene filmed from a truck at a logistics terminal, in the rain, in fog.",
+   "snowmid": "A driving scene filmed from a truck at a logistics terminal, in snow, at midday."
+  },
+  "edits": {
+   "orig": "Recorded boxes",
+   "addcar": "Add a car"
+  },
+  "samples": {
+   "orig": [
+    "real",
+    "overmorn",
+    "rainmid",
+    "rainnight",
+    "fognight",
+    "rainfog",
+    "snowmid"
+   ],
+   "addcar": [
+    "real",
+    "overmorn",
+    "rainmid",
+    "rainnight",
+    "fognight",
+    "rainfog",
+    "snowmid"
+   ]
+  },
+  "frame": [
+   756,
+   712
+  ]
+ }
+}
