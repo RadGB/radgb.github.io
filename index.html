@@ -136,6 +136,10 @@ section + section{border-top:1px solid var(--line)}
 /* interactive demo */
 .dm-lead{color:var(--muted);font-size:1.15rem;margin:-6px 0 14px}
 .dm-scenes{margin-bottom:12px}
+.dm-top{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,2fr);gap:10px 14px;align-items:center;margin-bottom:12px}
+.dm-top .dm-scenes,.dm-top .dm-nocam{margin:0}
+.dm-top .dm-scenes{justify-self:start}
+.dm-top .dm-nocam{display:block}
 .dm-two{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,2fr);gap:14px;align-items:stretch;margin-bottom:14px}
 .dm-p{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px;align-content:start;padding:12px 14px}
 .dm-p1{grid-template-columns:minmax(0,.75fr) minmax(0,1fr)}
@@ -167,7 +171,7 @@ section + section{border-top:1px solid var(--line)}
 .dm-outbar{grid-column:1/-1;margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 18px}
 .dm-outbar .dm-leg{margin:0}
 #dm-play{border-radius:4px;white-space:nowrap}
-@media (max-width:1000px){ .dm-two{grid-template-columns:1fr} }
+@media (max-width:1000px){ .dm-two,.dm-top{grid-template-columns:1fr} }
 @media (max-width:600px){ .dm-p,.dm-p1{grid-template-columns:1fr} .dm-ctrl{margin-bottom:10px} }
 
 /* tabs (supp segmented control) */
@@ -279,18 +283,21 @@ footer{padding-block:28px 44px;color:var(--muted);font-size:.95rem;text-align:ce
     video diffusion model, we find, strikingly, that video pretraining transfers to radar, which the model never saw, halving
     the Doppler error compared with random initialization. On MAN TruckScenes, a camera–radar detector trained on real data
     keeps 70% of its real-data mAP on our scenes in poor visibility, versus 29% on scenes from a cascade of existing video and
-    camera-to-radar generators retrained with the same inputs. Added to limited real data, our scenes improve fusion detection
-    by 3.6 mAP, and editing the scene description changes both sensors together. Together, these results make it practical to
-    train and test radar perception on such events, specified directly rather than through a camera.</p>
+    camera-to-radar generators retrained with the same inputs. On nuScenes, with a different vehicle and radar, a camera–radar
+    detector keeps 84% on our scenes, versus 52%. Added to limited real data, our scenes improve fusion detection by 3.6 mAP,
+    and editing the scene description changes both sensors. Together, these results make it practical to train and test radar
+    perception across scenarios and visibilities, specified directly rather than through a camera.</p>
   </div>
 </section>
 
 <section id="joint" class="wrap">
   <div class="shead"><h2>Joint generation</h2></div>
-  <p class="lead dm-lead">Pick the inputs. Camera and radar are generated together, from the same seed.</p>
-  <p class="dm-nocam"><b>No camera image is given</b>, so the generated scene differs from the real recording. The ego trajectory is always given.</p>
+  <p class="lead dm-lead">Pick the inputs. Camera and radar are generated together, from the same seed. The ego trajectory is always given.</p>
   <div class="demo" id="cond-demo">
-    <div class="seg dm-scenes" role="tablist" aria-label="Scene"></div>
+    <div class="dm-top">
+      <div class="seg dm-scenes" role="tablist" aria-label="Scene"></div>
+      <p class="dm-nocam"><b>No camera image is given</b>, so the generated scene differs from the real recording.</p>
+    </div>
     <div class="dm-two">
     <div class="dm-card dm-p dm-p1">
       <div class="dm-lab dm-span">Inputs</div>
